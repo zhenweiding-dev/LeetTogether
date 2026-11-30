@@ -1,6 +1,6 @@
 {
-  "date": "2026-11-28",
-  "fetched_at": "2026-11-28T08:00:27+00:00",
+  "date": "2026-11-29",
+  "fetched_at": "2026-11-30T06:30:27+00:00",
   "members": {
     "m1": {
       "recent_ac": [
@@ -837,6 +837,31 @@
     "m9": {
       "recent_ac": [
         {
+          "title": "Design Hit Counter",
+          "slug": "design-hit-counter",
+          "ts": 1796019850
+        },
+        {
+          "title": "Number of Recent Calls",
+          "slug": "number-of-recent-calls",
+          "ts": 1796016297
+        },
+        {
+          "title": "Logger Rate Limiter",
+          "slug": "logger-rate-limiter",
+          "ts": 1796013473
+        },
+        {
+          "title": "LRU Cache",
+          "slug": "lru-cache",
+          "ts": 1796000591
+        },
+        {
+          "title": "Restore IP Addresses",
+          "slug": "restore-ip-addresses",
+          "ts": 1795979287
+        },
+        {
           "title": "Longest Substring Without Repeating Characters",
           "slug": "longest-substring-without-repeating-characters",
           "ts": 1793383704
@@ -910,31 +935,6 @@
           "title": "Find All Anagrams in a String",
           "slug": "find-all-anagrams-in-a-string",
           "ts": 1792897377
-        },
-        {
-          "title": "Max Consecutive Ones III",
-          "slug": "max-consecutive-ones-iii",
-          "ts": 1792896453
-        },
-        {
-          "title": "Minimum Size Subarray Sum",
-          "slug": "minimum-size-subarray-sum",
-          "ts": 1792896036
-        },
-        {
-          "title": "Maximum Average Subarray I",
-          "slug": "maximum-average-subarray-i",
-          "ts": 1792893190
-        },
-        {
-          "title": "Longest Word in Dictionary through Deleting",
-          "slug": "longest-word-in-dictionary-through-deleting",
-          "ts": 1792885883
-        },
-        {
-          "title": "Two Sum II - Input Array Is Sorted",
-          "slug": "two-sum-ii-input-array-is-sorted",
-          "ts": 1792885102
         }
       ]
     },

@@ -2957,6 +2957,15 @@
       "Floyd's Cycle Finding Algorithm"
     ]
   },
+  "logger-rate-limiter": {
+    "difficulty": "Easy",
+    "frontend_id": "359",
+    "tags": [
+      "Hash Table",
+      "Design",
+      "Data Stream"
+    ]
+  },
   "longest-absolute-file-path": {
     "difficulty": "Medium",
     "tags": [
@@ -5322,6 +5331,15 @@
       "Breadth-First Search",
       "Union-Find",
       "Graph Theory"
+    ]
+  },
+  "number-of-recent-calls": {
+    "difficulty": "Easy",
+    "frontend_id": "933",
+    "tags": [
+      "Design",
+      "Queue",
+      "Data Stream"
     ]
   },
   "number-of-sets-of-k-non-overlapping-line-segments": {
