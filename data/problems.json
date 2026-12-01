@@ -7430,6 +7430,15 @@
       "Counting"
     ]
   },
+  "task-scheduler-ii": {
+    "difficulty": "Medium",
+    "frontend_id": "2365",
+    "tags": [
+      "Array",
+      "Hash Table",
+      "Simulation"
+    ]
+  },
   "text-justification": {
     "difficulty": "Hard",
     "frontend_id": "68",
