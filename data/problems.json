@@ -1625,6 +1625,17 @@
       "Bit Manipulation"
     ]
   },
+  "dot-product-of-two-sparse-vectors": {
+    "difficulty": "Medium",
+    "frontend_id": "1570",
+    "tags": [
+      "Array",
+      "Hash Table",
+      "Two Pointers",
+      "Design",
+      "Linear Algebra"
+    ]
+  },
   "dungeon-game": {
     "difficulty": "Hard",
     "frontend_id": "174",
@@ -2955,6 +2966,16 @@
       "Linked List",
       "Two Pointers",
       "Floyd's Cycle Finding Algorithm"
+    ]
+  },
+  "linked-list-random-node": {
+    "difficulty": "Medium",
+    "frontend_id": "382",
+    "tags": [
+      "Linked List",
+      "Math",
+      "Reservoir Sampling",
+      "Randomized"
     ]
   },
   "logger-rate-limiter": {
