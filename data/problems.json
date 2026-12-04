@@ -1432,6 +1432,16 @@
     "frontend_id": "4080",
     "tags": []
   },
+  "design-circular-queue": {
+    "difficulty": "Medium",
+    "frontend_id": "622",
+    "tags": [
+      "Array",
+      "Linked List",
+      "Design",
+      "Queue"
+    ]
+  },
   "design-front-middle-back-queue": {
     "difficulty": "Medium",
     "frontend_id": "1670",
@@ -2195,6 +2205,13 @@
       "String",
       "Queue",
       "Counting"
+    ]
+  },
+  "fizz-buzz-multithreaded": {
+    "difficulty": "Medium",
+    "frontend_id": "1195",
+    "tags": [
+      "Concurrency"
     ]
   },
   "flatten-binary-tree-to-linked-list": {
