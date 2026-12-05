@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-03",
-  "fetched_at": "2026-12-04T07:00:25+00:00",
+  "date": "2026-12-04",
+  "fetched_at": "2026-12-05T07:30:21+00:00",
   "members": {
     "m1": {
       "recent_ac": [
@@ -109,6 +109,11 @@
     "m2": {
       "recent_ac": [
         {
+          "title": "Merge k Sorted Lists",
+          "slug": "merge-k-sorted-lists",
+          "ts": 1796371781
+        },
+        {
           "title": "LRU Cache",
           "slug": "lru-cache",
           "ts": 1796332501
@@ -202,11 +207,6 @@
           "title": "Spiral Matrix",
           "slug": "spiral-matrix",
           "ts": 1791156270
-        },
-        {
-          "title": "Rotate Image",
-          "slug": "rotate-image",
-          "ts": 1791151425
         }
       ]
     },
@@ -837,6 +837,41 @@
     "m9": {
       "recent_ac": [
         {
+          "title": "Design Memory Allocator",
+          "slug": "design-memory-allocator",
+          "ts": 1796454103
+        },
+        {
+          "title": "Min Stack",
+          "slug": "min-stack",
+          "ts": 1796453155
+        },
+        {
+          "title": "Insert Delete GetRandom O(1)",
+          "slug": "insert-delete-getrandom-o1",
+          "ts": 1796452586
+        },
+        {
+          "title": "Design HashMap",
+          "slug": "design-hashmap",
+          "ts": 1796451370
+        },
+        {
+          "title": "Fizz Buzz",
+          "slug": "fizz-buzz",
+          "ts": 1796437806
+        },
+        {
+          "title": "Decode String",
+          "slug": "decode-string",
+          "ts": 1796437556
+        },
+        {
+          "title": "Minimum Operations to Reduce an Integer to 0",
+          "slug": "minimum-operations-to-reduce-an-integer-to-0",
+          "ts": 1796422130
+        },
+        {
           "title": "Fizz Buzz Multithreaded",
           "slug": "fizz-buzz-multithreaded",
           "ts": 1796366899
@@ -900,41 +935,6 @@
           "title": "Dot Product of Two Sparse Vectors",
           "slug": "dot-product-of-two-sparse-vectors",
           "ts": 1796157698
-        },
-        {
-          "title": "Task Scheduler II",
-          "slug": "task-scheduler-ii",
-          "ts": 1796108236
-        },
-        {
-          "title": "Reorganize String",
-          "slug": "reorganize-string",
-          "ts": 1796107615
-        },
-        {
-          "title": "Single-Threaded CPU",
-          "slug": "single-threaded-cpu",
-          "ts": 1796106717
-        },
-        {
-          "title": "Task Scheduler",
-          "slug": "task-scheduler",
-          "ts": 1796101151
-        },
-        {
-          "title": "Design Hit Counter",
-          "slug": "design-hit-counter",
-          "ts": 1796019850
-        },
-        {
-          "title": "Number of Recent Calls",
-          "slug": "number-of-recent-calls",
-          "ts": 1796016297
-        },
-        {
-          "title": "Logger Rate Limiter",
-          "slug": "logger-rate-limiter",
-          "ts": 1796013473
         }
       ]
     },

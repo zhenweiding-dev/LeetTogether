@@ -1464,6 +1464,17 @@
       "Shortest Path"
     ]
   },
+  "design-hashmap": {
+    "difficulty": "Easy",
+    "frontend_id": "706",
+    "tags": [
+      "Array",
+      "Hash Table",
+      "Linked List",
+      "Design",
+      "Hash Function"
+    ]
+  },
   "design-hit-counter": {
     "difficulty": "Medium",
     "frontend_id": "362",
@@ -2205,6 +2216,15 @@
       "String",
       "Queue",
       "Counting"
+    ]
+  },
+  "fizz-buzz": {
+    "difficulty": "Easy",
+    "frontend_id": "412",
+    "tags": [
+      "Math",
+      "String",
+      "Simulation"
     ]
   },
   "fizz-buzz-multithreaded": {
@@ -4794,6 +4814,15 @@
       "Queue",
       "Sliding Window",
       "Prefix Sum"
+    ]
+  },
+  "minimum-operations-to-reduce-an-integer-to-0": {
+    "difficulty": "Medium",
+    "frontend_id": "2571",
+    "tags": [
+      "Dynamic Programming",
+      "Greedy",
+      "Bit Manipulation"
     ]
   },
   "minimum-operations-to-reduce-x-to-zero": {
