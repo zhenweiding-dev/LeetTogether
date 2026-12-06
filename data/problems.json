@@ -5915,6 +5915,20 @@
     "frontend_id": "4081",
     "tags": []
   },
+  "print-foobar-alternately": {
+    "difficulty": "Medium",
+    "frontend_id": "1115",
+    "tags": [
+      "Concurrency"
+    ]
+  },
+  "print-in-order": {
+    "difficulty": "Easy",
+    "frontend_id": "1114",
+    "tags": [
+      "Concurrency"
+    ]
+  },
   "product-of-array-except-self": {
     "difficulty": "Medium",
     "frontend_id": "238",
@@ -6077,6 +6091,15 @@
       "Breadth-First Search",
       "Union-Find",
       "Graph Theory"
+    ]
+  },
+  "read-n-characters-given-read4-ii-call-multiple-times": {
+    "difficulty": "Hard",
+    "frontend_id": "158",
+    "tags": [
+      "Array",
+      "Simulation",
+      "Interactive"
     ]
   },
   "rearrange-array-by-removing-distinct-values": {
