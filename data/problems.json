@@ -640,6 +640,7 @@
   },
   "car-pooling": {
     "difficulty": "Medium",
+    "frontend_id": "1094",
     "tags": [
       "Array",
       "Sorting",
@@ -1425,6 +1426,13 @@
       "Linked List",
       "Design",
       "Doubly-Linked List"
+    ]
+  },
+  "design-bounded-blocking-queue": {
+    "difficulty": "Medium",
+    "frontend_id": "1188",
+    "tags": [
+      "Concurrency"
     ]
   },
   "design-bus-seat-booking-system": {
