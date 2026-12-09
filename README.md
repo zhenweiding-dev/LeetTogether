@@ -10,7 +10,7 @@
 
 ## 🏆 Leaderboard
 
-⏳ **2/10 submitted today** · pending: cheers🍻, Alan, Andrea, Glo, xiao, people, cici, john
+⏳ **1/10 submitted today** · pending: sky, cheers🍻, Alan, Andrea, xiao, people, cici, john, Glo
 
 <table>
 <thead>
@@ -25,84 +25,84 @@
 </thead>
 <tbody>
 <tr>
-<td align="left">🥇 <code>kitty</code> 🔺</td>
-<td align="center"><code>7 ✅丨22 pts</code></td>
-<td align="center"><code>7 ✅丨<b>22 pts</b></code></td>
-<td align="center"><code>✨ 1</code></td>
-<td align="center"><code>· ▁ · · · · · · · · · · · ▅</code></td>
-<td align="center"><code>40/89</code></td>
+<td align="left">🥇 <code>kitty</code></td>
+<td align="center"><code>11 ✅丨32 pts</code></td>
+<td align="center"><code>18 ✅丨<b>54 pts</b></code></td>
+<td align="center"><code>💫 2</code></td>
+<td align="center"><code>▁ · · · · · · · · · · · ▅ ▇</code></td>
+<td align="center"><code>41/90</code></td>
 </tr>
 <tr>
-<td align="left">🥈 <code>sky</code> 🔻</td>
-<td align="center"><code>6 ✅丨18 pts</code></td>
-<td align="center"><code>33 ✅丨<b>86 pts</b></code></td>
+<td align="left">🥈 <code>sky</code></td>
+<td align="center"><code>0 ✅丨0 pts</code></td>
+<td align="center"><code>24 ✅丨<b>67 pts</b></code></td>
 <td align="center"><code>✨ 1</code></td>
-<td align="center"><code>· · · · · ▅ ▃ ▇ · ▃ ▅ ▅ · ▅</code></td>
+<td align="center"><code>· · · · ▅ ▃ ▇ · ▃ ▅ ▅ · ▅ ·</code></td>
 <td align="center"><code>28/82</code></td>
 </tr>
 <tr>
-<td align="left">🥉 <code>cheers🍻</code> 🔻</td>
+<td align="left">🥉 <code>cheers🍻</code></td>
 <td align="center"><code>0 ✅丨0 pts</code></td>
-<td align="center"><code>10 ✅丨<b>36 pts</b></code></td>
+<td align="center"><code>7 ✅丨<b>27 pts</b></code></td>
 <td align="center"><code>😴 0</code></td>
-<td align="center"><code>· · · · · · ▁ ▃ ▃ ▁ ▁ · · ·</code></td>
-<td align="center"><code>37/107</code></td>
+<td align="center"><code>· · · · · ▁ ▃ ▃ ▁ ▁ · · · ·</code></td>
+<td align="center"><code>37/108</code></td>
 </tr>
 <tr>
-<td align="left"><code>4</code> <code>Alan</code> 🔻</td>
+<td align="left"><code>4</code> <code>Alan</code></td>
 <td align="center"><code>0 ✅丨0 pts</code></td>
-<td align="center"><code>3 ✅丨<b>9 pts</b></code></td>
+<td align="center"><code>2 ✅丨<b>6 pts</b></code></td>
 <td align="center"><code>😴 0</code></td>
-<td align="center"><code>▁ ▁ ▁ ▁ · · ▁ ▁ ▁ · · · · ·</code></td>
-<td align="center"><code>80/92</code></td>
+<td align="center"><code>▁ ▁ ▁ · · ▁ ▁ ▁ · · · · · ·</code></td>
+<td align="center"><code>80/93</code></td>
 </tr>
 <tr>
-<td align="left"><code>5</code> <code>Andrea</code> 🔻</td>
+<td align="left"><code>5</code> <code>Andrea</code></td>
 <td align="center"><code>0 ✅丨0 pts</code></td>
 <td align="center"><code>1 ✅丨<b>3 pts</b></code></td>
 <td align="center"><code>😴 0</code></td>
-<td align="center"><code>· · · · · · · · · · · ▁ · ·</code></td>
-<td align="center"><code>32/99</code></td>
+<td align="center"><code>· · · · · · · · · · ▁ · · ·</code></td>
+<td align="center"><code>32/100</code></td>
 </tr>
 <tr>
-<td align="left"><code>6</code> <code>Glo</code> 🔻</td>
-<td align="center"><code>0 ✅丨0 pts</code></td>
-<td align="center"><code>1 ✅丨<b>3 pts</b></code></td>
-<td align="center"><code>😴 0</code></td>
-<td align="center"><code>· · · · · · · ▁ · · · · · ·</code></td>
-<td align="center"><code>28/105</code></td>
-</tr>
-<tr>
-<td align="left"><code>7</code> <code>xiao</code> 🔻</td>
+<td align="left"><code>6</code> <code>xiao</code> 🔺</td>
 <td align="center"><code>0 ✅丨0 pts</code></td>
 <td align="center"><code>0 ✅丨<b>0 pts</b></code></td>
 <td align="center"><code>😴 0</code></td>
 <td align="center"><code>· · · · · · · · · · · · · ·</code></td>
-<td align="center"><code>54/105</code></td>
+<td align="center"><code>54/106</code></td>
 </tr>
 <tr>
-<td align="left"><code>8</code> <code>people</code></td>
+<td align="left"><code>7</code> <code>people</code> 🔺</td>
 <td align="center"><code>0 ✅丨0 pts</code></td>
 <td align="center"><code>0 ✅丨<b>0 pts</b></code></td>
 <td align="center"><code>😴 0</code></td>
 <td align="center"><code>· · · · · · · · · · · · · ·</code></td>
-<td align="center"><code>25/85</code></td>
+<td align="center"><code>25/86</code></td>
 </tr>
 <tr>
-<td align="left"><code>9</code> <code>cici</code></td>
+<td align="left"><code>8</code> <code>cici</code> 🔺</td>
 <td align="center"><code>0 ✅丨0 pts</code></td>
 <td align="center"><code>0 ✅丨<b>0 pts</b></code></td>
 <td align="center"><code>😴 0</code></td>
 <td align="center"><code>· · · · · · · · · · · · · ·</code></td>
-<td align="center"><code>33/80</code></td>
+<td align="center"><code>33/81</code></td>
 </tr>
 <tr>
-<td align="left"><code>10</code> <code>john</code></td>
+<td align="left"><code>9</code> <code>john</code> 🔺</td>
 <td align="center"><code>0 ✅丨0 pts</code></td>
 <td align="center"><code>0 ✅丨<b>0 pts</b></code></td>
 <td align="center"><code>😴 0</code></td>
 <td align="center"><code>· · · · · · · · · · · · · ·</code></td>
-<td align="center"><code>66/108</code></td>
+<td align="center"><code>66/109</code></td>
+</tr>
+<tr>
+<td align="left"><code>10</code> <code>Glo</code> 🔻</td>
+<td align="center"><code>0 ✅丨0 pts</code></td>
+<td align="center"><code>0 ✅丨<b>0 pts</b></code></td>
+<td align="center"><code>😴 0</code></td>
+<td align="center"><code>· · · · · · ▁ · · · · · · ·</code></td>
+<td align="center"><code>28/106</code></td>
 </tr>
 <tr><td colspan="6"><sub>🔥 <b>Streak</b> 😴0&nbsp; ✨1&nbsp; 💫2&nbsp; ⭐4&nbsp; 🌟6&nbsp; 🌙7&nbsp; 🌒10&nbsp; 🌓14&nbsp; 🌔20&nbsp; 🌕30&nbsp; ☀️37&nbsp; 🌈50&nbsp; 🦄100&nbsp; 👑365<br>📒 <b>Days</b> solved out of days in the group — one miss barely moves it<br>💡 <b>Scoring</b> Easy ×1 · Med ×3 · Hard ×6 — <b>✅</b> solved, <b>pts</b> weighted points<br>📊 <b>Last 14 days</b> <code>·</code> no submission · <code>░</code> no data</sub></td></tr>
 </tbody>
@@ -121,24 +121,19 @@
 <tbody>
 <tr>
 <td align="left"><code>kitty</code></td>
-<td align="left"><code>Med</code> <code>128</code> <a href="https://leetcode.com/problems/longest-consecutive-sequence/"><code>Longest Consecutive Sequence</code></a><br><code>Med</code> <code>3</code> <a href="https://leetcode.com/problems/longest-substring-without-repeating-characters/"><code>Longest Substring Without Repeating Characters</code></a><br><code>Med</code> <code>5</code> <a href="https://leetcode.com/problems/longest-palindromic-substring/"><code>Longest Palindromic Substring</code></a><br><code>Med</code> <code>133</code> <a href="https://leetcode.com/problems/clone-graph/"><code>Clone Graph</code></a><br><code>Med</code> <code>11</code> <a href="https://leetcode.com/problems/container-with-most-water/"><code>Container With Most Water</code></a><br><code>Easy</code> <code>125</code> <a href="https://leetcode.com/problems/valid-palindrome/"><code>Valid Palindrome</code></a><br><code>Hard</code> <code>124</code> <a href="https://leetcode.com/problems/binary-tree-maximum-path-sum/"><code>Binary Tree Maximum Path Sum</code></a></td>
-<td align="left"><code>Hash Table丨3</code> <code>String丨3</code> <code>Two Pointers丨3</code> <code>Array丨2</code> <code>Depth-First Search丨2</code> <code>Dynamic Programming丨2</code> <code>Binary Tree丨1</code> <code>Breadth-First Search丨1</code> …</td>
-</tr>
-<tr>
-<td align="left"><code>sky</code></td>
-<td align="left"><code>Med</code> <code>1188</code> <a href="https://leetcode.com/problems/design-bounded-blocking-queue/"><code>Design Bounded Blocking Queue</code></a><br><code>Med</code> <code>3</code> <a href="https://leetcode.com/problems/longest-substring-without-repeating-characters/"><code>Longest Substring Without Repeating Characters</code></a><br><code>Med</code> <code>93</code> <a href="https://leetcode.com/problems/restore-ip-addresses/"><code>Restore IP Addresses</code></a><br><code>Med</code> <code>200</code> <a href="https://leetcode.com/problems/number-of-islands/"><code>Number of Islands</code></a><br><code>Med</code> <code>253</code> <a href="https://leetcode.com/problems/meeting-rooms-ii/"><code>Meeting Rooms II</code></a><br><code>Med</code> <code>1094</code> <a href="https://leetcode.com/problems/car-pooling/"><code>Car Pooling</code></a></td>
-<td align="left"><code>Array丨3</code> <code>Heap (Priority Queue)丨2</code> <code>Prefix Sum丨2</code> <code>Sorting丨2</code> <code>String丨2</code> <code>Backtracking丨1</code> <code>Breadth-First Search丨1</code> …</td>
+<td align="left"><code>Med</code> <code>238</code> <a href="https://leetcode.com/problems/product-of-array-except-self/"><code>Product of Array Except Self</code></a><br><code>Med</code> <code>235</code> <a href="https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-search-tree/"><code>Lowest Common Ancestor of a Binary Search Tree</code></a><br><code>Med</code> <code>105</code> <a href="https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal/"><code>Construct Binary Tree from Preorder and Inorder Traversal</code></a><br><code>Easy</code> <code>104</code> <a href="https://leetcode.com/problems/maximum-depth-of-binary-tree/"><code>Maximum Depth of Binary Tree</code></a><br><code>Med</code> <code>1143</code> <a href="https://leetcode.com/problems/longest-common-subsequence/"><code>Longest Common Subsequence</code></a><br><code>Easy</code> <code>100</code> <a href="https://leetcode.com/problems/same-tree/"><code>Same Tree</code></a><br><code>Med</code> <code>347</code> <a href="https://leetcode.com/problems/top-k-frequent-elements/"><code>Top K Frequent Elements</code></a><br><code>Med</code> <code>91</code> <a href="https://leetcode.com/problems/decode-ways/"><code>Decode Ways</code></a><br><code>Med</code> <code>213</code> <a href="https://leetcode.com/problems/house-robber-ii/"><code>House Robber II</code></a><br><code>Hard</code> <code>23</code> <a href="https://leetcode.com/problems/merge-k-sorted-lists/"><code>Merge k Sorted Lists</code></a><br><code>Med</code> <code>19</code> <a href="https://leetcode.com/problems/remove-nth-node-from-end-of-list/"><code>Remove Nth Node From End of List</code></a></td>
+<td align="left"><code>Array丨4</code> <code>Binary Tree丨4</code> <code>Tree丨4</code> <code>Depth-First Search丨3</code> <code>Divide and Conquer丨3</code> <code>Dynamic Programming丨3</code> <code>Breadth-First Search丨2</code> <code>Hash Table丨2</code> <code>Heap (Priority Queue)丨2</code> <code>Linked List丨2</code> <code>String丨2</code> <code>Binary Lifting丨1</code> …</td>
 </tr>
 </tbody>
 </table>
 
 ## 🏷️ Tags, last 7 days
 
-> Easy 9 Med 42 Hard 4
+> Easy 7 Med 40 Hard 5
 
-> <code>🔢 Array丨27</code> <code>🗂️ Hash Table丨14</code> <code>🏗️ Design丨12</code> <code>🧵 String丨9</code> <code>⛰️ Heap (Priority Queue)丨8</code> <code>🤿 Depth-First Search丨7</code> <code>📶 Sorting丨7</code> <code>↔️ Two Pointers丨7</code> <code>🌊 Breadth-First Search丨6</code> <code>🧩 Dynamic Programming丨6</code> <code>🤑 Greedy丨6</code> <code>🔗 Linked List丨6</code> <code>⚔️ Divide and Conquer丨5</code> <code>🎮 Simulation丨5</code> <code>🤝 Union-Find丨5</code> <code>🎛️ Bit Manipulation丨4</code> <code>⚙️ Concurrency丨4</code> <code>🕸️ Graph Theory丨4</code> <code>➗ Math丨4</code> <code>➕ Prefix Sum丨4</code> <code>🔍 Binary Search丨3</code> <code>🚰 Data Stream丨3</code> <code>🧇 Matrix丨3</code> <code>🪙 Randomized丨3</code> <code>🎟️ Queue丨2</code> <code>⚡ Quickselect丨2</code> <code>🪟 Sliding Window丨2</code> <code>🥞 Stack丨2</code> <code>🧳 0-1 Knapsack</code> <code>↩️ Backtracking</code> <code>🌲 Binary Tree</code> <code>⚪ Borůvka&#x27;s Algorithm</code> <code>🪣 Bucket Sort</code> <code>🧮 Counting</code> <code>🪵 DP on Trees</code> <code>🪃 Directed Acyclic Graph</code> <code>⛓️ Doubly-Linked List</code> <code>#️⃣ Hash Function</code> <code>💬 Interactive</code> <code>🎒 Knapsack Problem</code> <code>⚪ Kruskal&#x27;s Algorithm</code> <code>⚪ Linear Algebra</code> <code>⚪ Manacher</code> <code>🪡 Merge Sort</code> <code>🌉 Minimum Spanning Tree</code> <code>⚪ Prim&#x27;s Algorithm</code> <code>🔁 Recursion</code> <code>🎣 Reservoir Sampling</code> <code>🧭 Topological Sort</code> <code>🏆 Tournament Sort</code> <code>🌳 Tree</code> <code>🌿 Trie</code>
+> <code>🔢 Array丨23</code> <code>🗂️ Hash Table丨13</code> <code>🧵 String丨11</code> <code>🏗️ Design丨10</code> <code>⛰️ Heap (Priority Queue)丨9</code> <code>🤿 Depth-First Search丨8</code> <code>🔗 Linked List丨7</code> <code>📶 Sorting丨7</code> <code>🌊 Breadth-First Search丨6</code> <code>⚔️ Divide and Conquer丨6</code> <code>🧩 Dynamic Programming丨6</code> <code>🤑 Greedy丨6</code> <code>↔️ Two Pointers丨6</code> <code>🌲 Binary Tree丨5</code> <code>🌳 Tree丨5</code> <code>⚙️ Concurrency丨4</code> <code>➕ Prefix Sum丨4</code> <code>🎮 Simulation丨4</code> <code>🤝 Union-Find丨4</code> <code>🚰 Data Stream丨3</code> <code>🧇 Matrix丨3</code> <code>⚡ Quickselect丨3</code> <code>🔍 Binary Search丨2</code> <code>🪣 Bucket Sort丨2</code> <code>🧮 Counting丨2</code> <code>➗ Math丨2</code> <code>🪡 Merge Sort丨2</code> <code>🎟️ Queue丨2</code> <code>🪟 Sliding Window丨2</code> <code>🥞 Stack丨2</code> <code>🏆 Tournament Sort丨2</code> <code>↩️ Backtracking</code> <code>⚪ Binary Lifting</code> <code>🎄 Binary Search Tree</code> <code>🎛️ Bit Manipulation</code> <code>🪵 DP on Trees</code> <code>⛓️ Doubly-Linked List</code> <code>🕸️ Graph Theory</code> <code>#️⃣ Hash Function</code> <code>💬 Interactive</code> <code>🧬 Longest Common Subsequence</code> <code>⚪ Lowest Common Ancestor</code> <code>⚪ Manacher</code> <code>🪙 Randomized</code> <code>🔁 Recursion</code> <code>🌿 Trie</code>
 
-<sub>🕒 Updated 2026-12-07 23:55 (America/Los_Angeles) · 16 day(s) of history · ⏱️ 100% of hourly runs landed</sub>
+<sub>🕒 Updated 2026-12-08 22:00 (America/Los_Angeles) · 16 day(s) of history · ⏱️ 100% of hourly runs landed</sub>
 
 <!-- LEADERBOARD:END -->
 

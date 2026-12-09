@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-07",
-  "fetched_at": "2026-12-08T07:55:20+00:00",
+  "date": "2026-12-08",
+  "fetched_at": "2026-12-09T06:00:34+00:00",
   "members": {
     "m1": {
       "recent_ac": [
@@ -629,6 +629,61 @@
     "m7": {
       "recent_ac": [
         {
+          "title": "Remove Nth Node From End of List",
+          "slug": "remove-nth-node-from-end-of-list",
+          "ts": 1796794733
+        },
+        {
+          "title": "Merge k Sorted Lists",
+          "slug": "merge-k-sorted-lists",
+          "ts": 1796783840
+        },
+        {
+          "title": "House Robber II",
+          "slug": "house-robber-ii",
+          "ts": 1796782417
+        },
+        {
+          "title": "Decode Ways",
+          "slug": "decode-ways",
+          "ts": 1796776055
+        },
+        {
+          "title": "Top K Frequent Elements",
+          "slug": "top-k-frequent-elements",
+          "ts": 1796774040
+        },
+        {
+          "title": "Same Tree",
+          "slug": "same-tree",
+          "ts": 1796772446
+        },
+        {
+          "title": "Longest Common Subsequence",
+          "slug": "longest-common-subsequence",
+          "ts": 1796772291
+        },
+        {
+          "title": "Maximum Depth of Binary Tree",
+          "slug": "maximum-depth-of-binary-tree",
+          "ts": 1796759128
+        },
+        {
+          "title": "Construct Binary Tree from Preorder and Inorder Traversal",
+          "slug": "construct-binary-tree-from-preorder-and-inorder-traversal",
+          "ts": 1796758414
+        },
+        {
+          "title": "Lowest Common Ancestor of a Binary Search Tree",
+          "slug": "lowest-common-ancestor-of-a-binary-search-tree",
+          "ts": 1796756021
+        },
+        {
+          "title": "Product of Array Except Self",
+          "slug": "product-of-array-except-self",
+          "ts": 1796755641
+        },
+        {
           "title": "Binary Tree Maximum Path Sum",
           "slug": "binary-tree-maximum-path-sum",
           "ts": 1796715243
@@ -672,61 +727,6 @@
           "title": "K-th Largest Perfect Subtree Size in Binary Tree",
           "slug": "k-th-largest-perfect-subtree-size-in-binary-tree",
           "ts": 1793560517
-        },
-        {
-          "title": "Basic Calculator",
-          "slug": "basic-calculator",
-          "ts": 1793556534
-        },
-        {
-          "title": "Minimize the Maximum Value of GCD-Connected Array",
-          "slug": "minimize-the-maximum-value-of-gcd-connected-array",
-          "ts": 1793511315
-        },
-        {
-          "title": "Largest Integer With Given Digit Sum",
-          "slug": "largest-integer-with-given-digit-sum",
-          "ts": 1793508592
-        },
-        {
-          "title": "Amount of Time for Binary Tree to Be Infected",
-          "slug": "amount-of-time-for-binary-tree-to-be-infected",
-          "ts": 1793507220
-        },
-        {
-          "title": "Single Element in a Sorted Array",
-          "slug": "single-element-in-a-sorted-array",
-          "ts": 1793492204
-        },
-        {
-          "title": "Delete Node in a BST",
-          "slug": "delete-node-in-a-bst",
-          "ts": 1793491331
-        },
-        {
-          "title": "Find the Length of the Longest Common Prefix",
-          "slug": "find-the-length-of-the-longest-common-prefix",
-          "ts": 1793486470
-        },
-        {
-          "title": "Design Memory Allocator",
-          "slug": "design-memory-allocator",
-          "ts": 1793486163
-        },
-        {
-          "title": "Remove Duplicate Letters",
-          "slug": "remove-duplicate-letters",
-          "ts": 1793485244
-        },
-        {
-          "title": "Longest Mountain in Array",
-          "slug": "longest-mountain-in-array",
-          "ts": 1793470557
-        },
-        {
-          "title": "Number of Closed Islands",
-          "slug": "number-of-closed-islands",
-          "ts": 1793468886
         }
       ]
     },
