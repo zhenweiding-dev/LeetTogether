@@ -123,6 +123,16 @@
       "Simulation"
     ]
   },
+  "advantage-shuffle": {
+    "difficulty": "Medium",
+    "frontend_id": "870",
+    "tags": [
+      "Array",
+      "Two Pointers",
+      "Greedy",
+      "Sorting"
+    ]
+  },
   "alien-dictionary": {
     "difficulty": "Hard",
     "frontend_id": "269",
