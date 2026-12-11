@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-09",
-  "fetched_at": "2026-12-10T07:30:21+00:00",
+  "date": "2026-12-10",
+  "fetched_at": "2026-12-11T07:30:24+00:00",
   "members": {
     "m1": {
       "recent_ac": [
@@ -629,6 +629,31 @@
     "m7": {
       "recent_ac": [
         {
+          "title": "Stock Price Fluctuation ",
+          "slug": "stock-price-fluctuation",
+          "ts": 1796972790
+        },
+        {
+          "title": "Seat Reservation Manager",
+          "slug": "seat-reservation-manager",
+          "ts": 1796961371
+        },
+        {
+          "title": "Design Parking System",
+          "slug": "design-parking-system",
+          "ts": 1796960595
+        },
+        {
+          "title": "Online Stock Span",
+          "slug": "online-stock-span",
+          "ts": 1796950682
+        },
+        {
+          "title": "Process Tasks Using Servers",
+          "slug": "process-tasks-using-servers",
+          "ts": 1796942205
+        },
+        {
           "title": "Accounts Merge",
           "slug": "accounts-merge",
           "ts": 1796886217
@@ -702,31 +727,6 @@
           "title": "Remove Nth Node From End of List",
           "slug": "remove-nth-node-from-end-of-list",
           "ts": 1796794733
-        },
-        {
-          "title": "Merge k Sorted Lists",
-          "slug": "merge-k-sorted-lists",
-          "ts": 1796783840
-        },
-        {
-          "title": "House Robber II",
-          "slug": "house-robber-ii",
-          "ts": 1796782417
-        },
-        {
-          "title": "Decode Ways",
-          "slug": "decode-ways",
-          "ts": 1796776055
-        },
-        {
-          "title": "Top K Frequent Elements",
-          "slug": "top-k-frequent-elements",
-          "ts": 1796774040
-        },
-        {
-          "title": "Same Tree",
-          "slug": "same-tree",
-          "ts": 1796772446
         }
       ]
     },
@@ -837,6 +837,11 @@
     "m9": {
       "recent_ac": [
         {
+          "title": "Design Bounded Blocking Queue",
+          "slug": "design-bounded-blocking-queue",
+          "ts": 1796971271
+        },
+        {
           "title": "Car Pooling",
           "slug": "car-pooling",
           "ts": 1796708139
@@ -930,11 +935,6 @@
           "title": "Decode String",
           "slug": "decode-string",
           "ts": 1796437556
-        },
-        {
-          "title": "Minimum Operations to Reduce an Integer to 0",
-          "slug": "minimum-operations-to-reduce-an-integer-to-0",
-          "ts": 1796422130
         }
       ]
     },

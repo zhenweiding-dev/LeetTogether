@@ -1525,6 +1525,15 @@
       "Simulation"
     ]
   },
+  "design-parking-system": {
+    "difficulty": "Easy",
+    "frontend_id": "1603",
+    "tags": [
+      "Design",
+      "Simulation",
+      "Counting"
+    ]
+  },
   "design-task-manager": {
     "difficulty": "Medium",
     "frontend_id": "3408",
@@ -5947,6 +5956,14 @@
       "Concurrency"
     ]
   },
+  "process-tasks-using-servers": {
+    "difficulty": "Medium",
+    "frontend_id": "1882",
+    "tags": [
+      "Array",
+      "Heap (Priority Queue)"
+    ]
+  },
   "product-of-array-except-self": {
     "difficulty": "Medium",
     "frontend_id": "238",
@@ -6716,6 +6733,14 @@
       "Heap (Priority Queue)"
     ]
   },
+  "seat-reservation-manager": {
+    "difficulty": "Medium",
+    "frontend_id": "1845",
+    "tags": [
+      "Design",
+      "Heap (Priority Queue)"
+    ]
+  },
   "self-dividing-numbers": {
     "difficulty": "Easy",
     "frontend_id": "728",
@@ -7182,6 +7207,17 @@
       "Stack",
       "Monotonic Stack",
       "Simulation"
+    ]
+  },
+  "stock-price-fluctuation": {
+    "difficulty": "Medium",
+    "frontend_id": "2034",
+    "tags": [
+      "Hash Table",
+      "Design",
+      "Heap (Priority Queue)",
+      "Data Stream",
+      "Ordered Set"
     ]
   },
   "stone-game": {
