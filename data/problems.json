@@ -3059,6 +3059,16 @@
       "Depth-First Search"
     ]
   },
+  "longest-arithmetic-subsequence": {
+    "difficulty": "Medium",
+    "frontend_id": "1027",
+    "tags": [
+      "Array",
+      "Hash Table",
+      "Binary Search",
+      "Dynamic Programming"
+    ]
+  },
   "longest-common-prefix": {
     "difficulty": "Easy",
     "frontend_id": "14",
@@ -7618,6 +7628,16 @@
       "Backtracking"
     ]
   },
+  "the-latest-time-to-catch-a-bus": {
+    "difficulty": "Medium",
+    "frontend_id": "2332",
+    "tags": [
+      "Array",
+      "Two Pointers",
+      "Binary Search",
+      "Sorting"
+    ]
+  },
   "the-number-of-beautiful-subsets": {
     "difficulty": "Medium",
     "frontend_id": "2597",
@@ -7633,6 +7653,7 @@
   },
   "the-number-of-the-smallest-unoccupied-chair": {
     "difficulty": "Medium",
+    "frontend_id": "1942",
     "tags": [
       "Array",
       "Hash Table",

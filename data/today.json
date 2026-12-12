@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-10",
-  "fetched_at": "2026-12-11T07:30:24+00:00",
+  "date": "2026-12-11",
+  "fetched_at": "2026-12-11T22:00:28+00:00",
   "members": {
     "m1": {
       "recent_ac": [
@@ -629,6 +629,26 @@
     "m7": {
       "recent_ac": [
         {
+          "title": "The Number of the Smallest Unoccupied Chair",
+          "slug": "the-number-of-the-smallest-unoccupied-chair",
+          "ts": 1797024981
+        },
+        {
+          "title": "Longest Arithmetic Subsequence",
+          "slug": "longest-arithmetic-subsequence",
+          "ts": 1797018051
+        },
+        {
+          "title": "Find the Most Competitive Subsequence",
+          "slug": "find-the-most-competitive-subsequence",
+          "ts": 1797017018
+        },
+        {
+          "title": "The Latest Time to Catch a Bus",
+          "slug": "the-latest-time-to-catch-a-bus",
+          "ts": 1797015347
+        },
+        {
           "title": "Stock Price Fluctuation ",
           "slug": "stock-price-fluctuation",
           "ts": 1796972790
@@ -707,26 +727,6 @@
           "title": "Reorganize String",
           "slug": "reorganize-string",
           "ts": 1796856088
-        },
-        {
-          "title": "Task Scheduler",
-          "slug": "task-scheduler",
-          "ts": 1796854843
-        },
-        {
-          "title": "Daily Temperatures",
-          "slug": "daily-temperatures",
-          "ts": 1796848350
-        },
-        {
-          "title": "Remove K Digits",
-          "slug": "remove-k-digits",
-          "ts": 1796846557
-        },
-        {
-          "title": "Remove Nth Node From End of List",
-          "slug": "remove-nth-node-from-end-of-list",
-          "ts": 1796794733
         }
       ]
     },
