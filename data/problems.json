@@ -4588,6 +4588,16 @@
       "Matrix"
     ]
   },
+  "minimum-fuel-cost-to-report-to-the-capital": {
+    "difficulty": "Medium",
+    "frontend_id": "2477",
+    "tags": [
+      "Tree",
+      "Depth-First Search",
+      "Breadth-First Search",
+      "Graph Theory"
+    ]
+  },
   "minimum-genetic-mutation": {
     "difficulty": "Medium",
     "frontend_id": "433",

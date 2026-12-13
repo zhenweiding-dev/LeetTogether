@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-11",
-  "fetched_at": "2026-12-11T22:00:28+00:00",
+  "date": "2026-12-12",
+  "fetched_at": "2026-12-13T02:30:30+00:00",
   "members": {
     "m1": {
       "recent_ac": [
@@ -629,6 +629,16 @@
     "m7": {
       "recent_ac": [
         {
+          "title": "Minimum Fuel Cost to Report to the Capital",
+          "slug": "minimum-fuel-cost-to-report-to-the-capital",
+          "ts": 1797127269
+        },
+        {
+          "title": "Beautiful Towers II",
+          "slug": "beautiful-towers-ii",
+          "ts": 1797107198
+        },
+        {
           "title": "The Number of the Smallest Unoccupied Chair",
           "slug": "the-number-of-the-smallest-unoccupied-chair",
           "ts": 1797024981
@@ -717,16 +727,6 @@
           "title": "Capacity To Ship Packages Within D Days",
           "slug": "capacity-to-ship-packages-within-d-days",
           "ts": 1796861711
-        },
-        {
-          "title": "Top K Frequent Words",
-          "slug": "top-k-frequent-words",
-          "ts": 1796859005
-        },
-        {
-          "title": "Reorganize String",
-          "slug": "reorganize-string",
-          "ts": 1796856088
         }
       ]
     },
