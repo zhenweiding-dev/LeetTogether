@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-12",
-  "fetched_at": "2026-12-13T02:30:30+00:00",
+  "date": "2026-12-13",
+  "fetched_at": "2026-12-13T20:00:34+00:00",
   "members": {
     "m1": {
       "recent_ac": [
@@ -629,6 +629,16 @@
     "m7": {
       "recent_ac": [
         {
+          "title": "Maximum Subarray Min-Product",
+          "slug": "maximum-subarray-min-product",
+          "ts": 1797191379
+        },
+        {
+          "title": "Reorder Routes to Make All Paths Lead to the City Zero",
+          "slug": "reorder-routes-to-make-all-paths-lead-to-the-city-zero",
+          "ts": 1797187108
+        },
+        {
           "title": "Minimum Fuel Cost to Report to the Capital",
           "slug": "minimum-fuel-cost-to-report-to-the-capital",
           "ts": 1797127269
@@ -717,16 +727,6 @@
           "title": "Word Break",
           "slug": "word-break",
           "ts": 1796864687
-        },
-        {
-          "title": "Search in Rotated Sorted Array",
-          "slug": "search-in-rotated-sorted-array",
-          "ts": 1796863319
-        },
-        {
-          "title": "Capacity To Ship Packages Within D Days",
-          "slug": "capacity-to-ship-packages-within-d-days",
-          "ts": 1796861711
         }
       ]
     },
