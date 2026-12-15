@@ -4452,6 +4452,16 @@
       "Dynamic Programming"
     ]
   },
+  "minimum-cost-of-a-path-with-special-roads": {
+    "difficulty": "Medium",
+    "frontend_id": "2662",
+    "tags": [
+      "Array",
+      "Graph Theory",
+      "Heap (Priority Queue)",
+      "Shortest Path"
+    ]
+  },
   "minimum-cost-of-buying-candies-with-discount": {
     "difficulty": "Easy",
     "frontend_id": "2144",
