@@ -5298,6 +5298,16 @@
       "Two Pointers"
     ]
   },
+  "non-decreasing-subsequences": {
+    "difficulty": "Medium",
+    "frontend_id": "491",
+    "tags": [
+      "Array",
+      "Hash Table",
+      "Backtracking",
+      "Bit Manipulation"
+    ]
+  },
   "non-overlapping-intervals": {
     "difficulty": "Medium",
     "frontend_id": "435",

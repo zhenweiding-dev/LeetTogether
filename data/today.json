@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-15",
-  "fetched_at": "2026-12-16T06:30:22+00:00",
+  "date": "2026-12-16",
+  "fetched_at": "2026-12-17T07:30:20+00:00",
   "members": {
     "m1": {
       "recent_ac": [
@@ -629,6 +629,71 @@
     "m7": {
       "recent_ac": [
         {
+          "title": "3Sum Closest",
+          "slug": "3sum-closest",
+          "ts": 1797491642
+        },
+        {
+          "title": "Permutation in String",
+          "slug": "permutation-in-string",
+          "ts": 1797488445
+        },
+        {
+          "title": "Max Consecutive Ones",
+          "slug": "max-consecutive-ones",
+          "ts": 1797487943
+        },
+        {
+          "title": "Fruit Into Baskets",
+          "slug": "fruit-into-baskets",
+          "ts": 1797487735
+        },
+        {
+          "title": "Largest Number",
+          "slug": "largest-number",
+          "ts": 1797486396
+        },
+        {
+          "title": "Single Element in a Sorted Array",
+          "slug": "single-element-in-a-sorted-array",
+          "ts": 1797473505
+        },
+        {
+          "title": "First Missing Positive",
+          "slug": "first-missing-positive",
+          "ts": 1797471516
+        },
+        {
+          "title": "Letter Case Permutation",
+          "slug": "letter-case-permutation",
+          "ts": 1797468508
+        },
+        {
+          "title": "Partition to K Equal Sum Subsets",
+          "slug": "partition-to-k-equal-sum-subsets",
+          "ts": 1797467961
+        },
+        {
+          "title": "Non-decreasing Subsequences",
+          "slug": "non-decreasing-subsequences",
+          "ts": 1797462227
+        },
+        {
+          "title": "Generate Parentheses",
+          "slug": "generate-parentheses",
+          "ts": 1797448410
+        },
+        {
+          "title": "Combination Sum II",
+          "slug": "combination-sum-ii",
+          "ts": 1797447283
+        },
+        {
+          "title": "Combination Sum",
+          "slug": "combination-sum",
+          "ts": 1797446152
+        },
+        {
           "title": "Prime Subset Selection I",
           "slug": "prime-subset-selection-i",
           "ts": 1797402436
@@ -662,71 +727,6 @@
           "title": "Spiral Matrix",
           "slug": "spiral-matrix",
           "ts": 1797372681
-        },
-        {
-          "title": "Find Median from Data Stream",
-          "slug": "find-median-from-data-stream",
-          "ts": 1797367729
-        },
-        {
-          "title": "Longest Repeating Character Replacement",
-          "slug": "longest-repeating-character-replacement",
-          "ts": 1797364677
-        },
-        {
-          "title": "Subarray Sum Equals K",
-          "slug": "subarray-sum-equals-k",
-          "ts": 1797291951
-        },
-        {
-          "title": "Koko Eating Bananas",
-          "slug": "koko-eating-bananas",
-          "ts": 1797290977
-        },
-        {
-          "title": "Minimum Cost of a Path With Special Roads",
-          "slug": "minimum-cost-of-a-path-with-special-roads",
-          "ts": 1797289333
-        },
-        {
-          "title": "Solving Questions With Brainpower",
-          "slug": "solving-questions-with-brainpower",
-          "ts": 1797285582
-        },
-        {
-          "title": "Maximum Subarray Min-Product",
-          "slug": "maximum-subarray-min-product",
-          "ts": 1797191379
-        },
-        {
-          "title": "Reorder Routes to Make All Paths Lead to the City Zero",
-          "slug": "reorder-routes-to-make-all-paths-lead-to-the-city-zero",
-          "ts": 1797187108
-        },
-        {
-          "title": "Minimum Fuel Cost to Report to the Capital",
-          "slug": "minimum-fuel-cost-to-report-to-the-capital",
-          "ts": 1797127269
-        },
-        {
-          "title": "Beautiful Towers II",
-          "slug": "beautiful-towers-ii",
-          "ts": 1797107198
-        },
-        {
-          "title": "The Number of the Smallest Unoccupied Chair",
-          "slug": "the-number-of-the-smallest-unoccupied-chair",
-          "ts": 1797024981
-        },
-        {
-          "title": "Longest Arithmetic Subsequence",
-          "slug": "longest-arithmetic-subsequence",
-          "ts": 1797018051
-        },
-        {
-          "title": "Find the Most Competitive Subsequence",
-          "slug": "find-the-most-competitive-subsequence",
-          "ts": 1797017018
         }
       ]
     },
