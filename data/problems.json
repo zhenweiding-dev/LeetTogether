@@ -1137,6 +1137,15 @@
       "Backtracking"
     ]
   },
+  "count-pairs-of-connectable-servers-in-a-weighted-tree-network": {
+    "difficulty": "Medium",
+    "frontend_id": "3067",
+    "tags": [
+      "Array",
+      "Tree",
+      "Depth-First Search"
+    ]
+  },
   "count-pairs-that-form-a-complete-day-ii": {
     "difficulty": "Medium",
     "frontend_id": "3185",
@@ -1223,6 +1232,16 @@
       "Sliding Window"
     ]
   },
+  "count-the-number-of-complete-components": {
+    "difficulty": "Medium",
+    "frontend_id": "2685",
+    "tags": [
+      "Depth-First Search",
+      "Breadth-First Search",
+      "Union-Find",
+      "Graph Theory"
+    ]
+  },
   "count-the-number-of-good-nodes": {
     "difficulty": "Medium",
     "frontend_id": "3249",
@@ -1287,6 +1306,16 @@
       "Breadth-First Search",
       "Graph Theory",
       "Topological Sort"
+    ]
+  },
+  "create-binary-tree-from-descriptions": {
+    "difficulty": "Medium",
+    "frontend_id": "2196",
+    "tags": [
+      "Array",
+      "Hash Table",
+      "Tree",
+      "Binary Tree"
     ]
   },
   "custom-sort-string": {
