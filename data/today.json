@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-18",
-  "fetched_at": "2026-12-19T07:55:20+00:00",
+  "date": "2026-12-19",
+  "fetched_at": "2026-12-19T18:30:23+00:00",
   "members": {
     "m1": {
       "recent_ac": [
@@ -421,6 +421,11 @@
     "m5": {
       "recent_ac": [
         {
+          "title": "Daily Temperatures",
+          "slug": "daily-temperatures",
+          "ts": 1797704273
+        },
+        {
           "title": "Product of Array Except Self",
           "slug": "product-of-array-except-self",
           "ts": 1796495900
@@ -514,11 +519,6 @@
           "title": "Avoid Flood in The City",
           "slug": "avoid-flood-in-the-city",
           "ts": 1793159705
-        },
-        {
-          "title": "Maximum Length of Subarray With Positive Product",
-          "slug": "maximum-length-of-subarray-with-positive-product",
-          "ts": 1792865696
         }
       ]
     },
