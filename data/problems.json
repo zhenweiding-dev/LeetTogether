@@ -6826,6 +6826,15 @@
       "String"
     ]
   },
+  "separate-black-and-white-balls": {
+    "difficulty": "Medium",
+    "frontend_id": "2938",
+    "tags": [
+      "Two Pointers",
+      "String",
+      "Greedy"
+    ]
+  },
   "sequential-digits": {
     "difficulty": "Medium",
     "frontend_id": "1291",
