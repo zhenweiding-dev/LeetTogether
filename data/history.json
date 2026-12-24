@@ -5,207 +5,8 @@
     "medium": 3,
     "hard": 6
   },
-  "fetched_at": "2026-12-22T23:00:26+00:00",
+  "fetched_at": "2026-12-23T08:00:26+00:00",
   "days": {
-    "2026-12-07": {
-      "run_hours": "111111111111111111111111",
-      "tags": {
-        "Array": 5,
-        "Backtracking": 1,
-        "Binary Tree": 1,
-        "Breadth-First Search": 2,
-        "Concurrency": 1,
-        "DP on Trees": 1,
-        "Depth-First Search": 3,
-        "Dynamic Programming": 2,
-        "Graph Theory": 1,
-        "Greedy": 2,
-        "Hash Table": 4,
-        "Heap (Priority Queue)": 2,
-        "Manacher": 1,
-        "Matrix": 1,
-        "Prefix Sum": 2,
-        "Simulation": 1,
-        "Sliding Window": 2,
-        "Sorting": 2,
-        "String": 5,
-        "Tree": 1,
-        "Two Pointers": 4,
-        "Union-Find": 2
-      },
-      "members": {
-        "m1": {
-          "solved": {
-            "all": 228,
-            "easy": 63,
-            "medium": 141,
-            "hard": 24
-          },
-          "day": {
-            "count": 0,
-            "easy": 0,
-            "medium": 0,
-            "hard": 0
-          },
-          "streak": 0,
-          "days_solved": 66,
-          "days_seen": 109
-        },
-        "m2": {
-          "solved": {
-            "all": 106,
-            "easy": 34,
-            "medium": 66,
-            "hard": 6
-          },
-          "day": {
-            "count": 0,
-            "easy": 0,
-            "medium": 0,
-            "hard": 0
-          },
-          "streak": 0,
-          "days_solved": 37,
-          "days_seen": 108
-        },
-        "m3": {
-          "solved": {
-            "all": 58,
-            "easy": 17,
-            "medium": 34,
-            "hard": 7
-          },
-          "day": {
-            "count": 0,
-            "easy": 0,
-            "medium": 0,
-            "hard": 0
-          },
-          "streak": 0,
-          "days_solved": 28,
-          "days_seen": 106
-        },
-        "m4": {
-          "solved": {
-            "all": 980,
-            "easy": 240,
-            "medium": 700,
-            "hard": 40
-          },
-          "day": {
-            "count": 0,
-            "easy": 0,
-            "medium": 0,
-            "hard": 0
-          },
-          "streak": 0,
-          "days_solved": 54,
-          "days_seen": 106
-        },
-        "m5": {
-          "solved": {
-            "all": 570,
-            "easy": 179,
-            "medium": 348,
-            "hard": 43
-          },
-          "day": {
-            "count": 0,
-            "easy": 0,
-            "medium": 0,
-            "hard": 0
-          },
-          "streak": 0,
-          "days_solved": 32,
-          "days_seen": 100
-        },
-        "m6": {
-          "solved": {
-            "all": 428,
-            "easy": 138,
-            "medium": 259,
-            "hard": 31
-          },
-          "day": {
-            "count": 0,
-            "easy": 0,
-            "medium": 0,
-            "hard": 0
-          },
-          "streak": 0,
-          "days_solved": 80,
-          "days_seen": 93
-        },
-        "m7": {
-          "solved": {
-            "all": 811,
-            "easy": 267,
-            "medium": 503,
-            "hard": 41
-          },
-          "day": {
-            "count": 7,
-            "easy": 1,
-            "medium": 5,
-            "hard": 1
-          },
-          "streak": 1,
-          "days_solved": 40,
-          "days_seen": 89
-        },
-        "m8": {
-          "solved": {
-            "all": 783,
-            "easy": 189,
-            "medium": 516,
-            "hard": 78
-          },
-          "day": {
-            "count": 0,
-            "easy": 0,
-            "medium": 0,
-            "hard": 0
-          },
-          "streak": 0,
-          "days_solved": 25,
-          "days_seen": 86
-        },
-        "m9": {
-          "solved": {
-            "all": 434,
-            "easy": 118,
-            "medium": 277,
-            "hard": 39
-          },
-          "day": {
-            "count": 6,
-            "easy": 0,
-            "medium": 6,
-            "hard": 0
-          },
-          "streak": 1,
-          "days_solved": 28,
-          "days_seen": 82
-        },
-        "m10": {
-          "solved": {
-            "all": 462,
-            "easy": 107,
-            "medium": 308,
-            "hard": 47
-          },
-          "day": {
-            "count": 0,
-            "easy": 0,
-            "medium": 0,
-            "hard": 0
-          },
-          "streak": 0,
-          "days_solved": 33,
-          "days_seen": 81
-        }
-      }
-    },
     "2026-12-08": {
       "run_hours": "111111111111111111111111",
       "tags": {
@@ -2868,6 +2669,182 @@
             "medium": 0,
             "hard": 0
           },
+          "streak": 0,
+          "days_solved": 66,
+          "days_seen": 124
+        },
+        "m2": {
+          "solved": {
+            "all": 106,
+            "easy": 34,
+            "medium": 66,
+            "hard": 6
+          },
+          "day": {
+            "count": 0,
+            "easy": 0,
+            "medium": 0,
+            "hard": 0
+          },
+          "streak": 0,
+          "days_solved": 37,
+          "days_seen": 123
+        },
+        "m3": {
+          "solved": {
+            "all": 58,
+            "easy": 17,
+            "medium": 34,
+            "hard": 7
+          },
+          "day": {
+            "count": 0,
+            "easy": 0,
+            "medium": 0,
+            "hard": 0
+          },
+          "streak": 0,
+          "days_solved": 28,
+          "days_seen": 121
+        },
+        "m4": {
+          "solved": {
+            "all": 980,
+            "easy": 240,
+            "medium": 700,
+            "hard": 40
+          },
+          "day": {
+            "count": 0,
+            "easy": 0,
+            "medium": 0,
+            "hard": 0
+          },
+          "streak": 0,
+          "days_solved": 54,
+          "days_seen": 121
+        },
+        "m5": {
+          "solved": {
+            "all": 570,
+            "easy": 179,
+            "medium": 348,
+            "hard": 43
+          },
+          "day": {
+            "count": 0,
+            "easy": 0,
+            "medium": 0,
+            "hard": 0
+          },
+          "streak": 0,
+          "days_solved": 33,
+          "days_seen": 115
+        },
+        "m6": {
+          "solved": {
+            "all": 428,
+            "easy": 138,
+            "medium": 259,
+            "hard": 31
+          },
+          "day": {
+            "count": 0,
+            "easy": 0,
+            "medium": 0,
+            "hard": 0
+          },
+          "streak": 0,
+          "days_solved": 80,
+          "days_seen": 108
+        },
+        "m7": {
+          "solved": {
+            "all": 832,
+            "easy": 268,
+            "medium": 522,
+            "hard": 42
+          },
+          "day": {
+            "count": 1,
+            "easy": 0,
+            "medium": 1,
+            "hard": 0
+          },
+          "streak": 3,
+          "days_solved": 54,
+          "days_seen": 104
+        },
+        "m8": {
+          "solved": {
+            "all": 783,
+            "easy": 189,
+            "medium": 516,
+            "hard": 78
+          },
+          "day": {
+            "count": 0,
+            "easy": 0,
+            "medium": 0,
+            "hard": 0
+          },
+          "streak": 0,
+          "days_solved": 25,
+          "days_seen": 101
+        },
+        "m9": {
+          "solved": {
+            "all": 434,
+            "easy": 118,
+            "medium": 277,
+            "hard": 39
+          },
+          "day": {
+            "count": 0,
+            "easy": 0,
+            "medium": 0,
+            "hard": 0
+          },
+          "streak": 0,
+          "days_solved": 30,
+          "days_seen": 97
+        },
+        "m10": {
+          "solved": {
+            "all": 462,
+            "easy": 107,
+            "medium": 308,
+            "hard": 47
+          },
+          "day": {
+            "count": 0,
+            "easy": 0,
+            "medium": 0,
+            "hard": 0
+          },
+          "streak": 0,
+          "days_solved": 33,
+          "days_seen": 96
+        }
+      }
+    },
+    "2026-12-23": {
+      "run_hours": "111111111111111111111111",
+      "tags": {},
+      "members": {
+        "m1": {
+          "solved": {
+            "all": 228,
+            "easy": 63,
+            "medium": 141,
+            "hard": 24
+          },
+          "day": {
+            "count": 0,
+            "easy": 0,
+            "medium": 0,
+            "hard": 0
+          },
           "streak": 0
         },
         "m2": {
@@ -2953,12 +2930,12 @@
             "hard": 42
           },
           "day": {
-            "count": 1,
+            "count": 0,
             "easy": 0,
-            "medium": 1,
+            "medium": 0,
             "hard": 0
           },
-          "streak": 3
+          "streak": 0
         },
         "m8": {
           "solved": {
