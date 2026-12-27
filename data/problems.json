@@ -2588,6 +2588,14 @@
       "Binary Tree"
     ]
   },
+  "insertion-sort-list": {
+    "difficulty": "Medium",
+    "frontend_id": "147",
+    "tags": [
+      "Linked List",
+      "Sorting"
+    ]
+  },
   "integer-to-roman": {
     "difficulty": "Medium",
     "frontend_id": "12",
@@ -7753,6 +7761,15 @@
       "String",
       "Binary Search",
       "Design"
+    ]
+  },
+  "time-needed-to-inform-all-employees": {
+    "difficulty": "Medium",
+    "frontend_id": "1376",
+    "tags": [
+      "Tree",
+      "Depth-First Search",
+      "Breadth-First Search"
     ]
   },
   "top-k-frequent-elements": {
