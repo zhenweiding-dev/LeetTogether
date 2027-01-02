@@ -10,7 +10,7 @@
 
 ## 🏆 Leaderboard
 
-💤 **0/10 submitted today** · pending: kitty, Glo, xiao, people, Andrea, cici, sky, Alan, john, cheers🍻
+💤 **0/10 submitted today** · pending: Glo, xiao, kitty, people, Andrea, cici, sky, Alan, john, cheers🍻
 
 <table>
 <thead>
@@ -25,28 +25,28 @@
 </thead>
 <tbody>
 <tr>
-<td align="left">🥇 <code>kitty</code></td>
-<td align="center"><code>0 ✅丨0 pts</code></td>
-<td align="center"><code>7 ✅丨<b>21 pts</b></code></td>
-<td align="center"><code>😴 0</code></td>
-<td align="center"><code>· ▁ ▃ ▁ · · ▇ ▅ · · · · · ·</code></td>
-<td align="center"><code>56/113</code></td>
-</tr>
-<tr>
-<td align="left">🥈 <code>Glo</code></td>
+<td align="left">🥇 <code>Glo</code> 🔺</td>
 <td align="center"><code>0 ✅丨0 pts</code></td>
 <td align="center"><code>1 ✅丨<b>3 pts</b></code></td>
 <td align="center"><code>😴 0</code></td>
-<td align="center"><code>· · · · · · · · · · ▁ · · ·</code></td>
-<td align="center"><code>29/130</code></td>
+<td align="center"><code>· · · · · · · · · ▁ · · · ·</code></td>
+<td align="center"><code>29/131</code></td>
 </tr>
 <tr>
-<td align="left">🥉 <code>xiao</code></td>
+<td align="left">🥈 <code>xiao</code> 🔺</td>
 <td align="center"><code>0 ✅丨0 pts</code></td>
 <td align="center"><code>0 ✅丨<b>0 pts</b></code></td>
 <td align="center"><code>😴 0</code></td>
 <td align="center"><code>· · · · · · · · · · · · · ·</code></td>
-<td align="center"><code>54/130</code></td>
+<td align="center"><code>54/131</code></td>
+</tr>
+<tr>
+<td align="left">🥉 <code>kitty</code> 🔻</td>
+<td align="center"><code>0 ✅丨0 pts</code></td>
+<td align="center"><code>0 ✅丨<b>0 pts</b></code></td>
+<td align="center"><code>😴 0</code></td>
+<td align="center"><code>▁ ▃ ▁ · · ▇ ▅ · · · · · · ·</code></td>
+<td align="center"><code>56/114</code></td>
 </tr>
 <tr>
 <td align="left"><code>4</code> <code>people</code></td>
@@ -54,15 +54,15 @@
 <td align="center"><code>0 ✅丨<b>0 pts</b></code></td>
 <td align="center"><code>😴 0</code></td>
 <td align="center"><code>· · · · · · · · · · · · · ·</code></td>
-<td align="center"><code>25/110</code></td>
+<td align="center"><code>25/111</code></td>
 </tr>
 <tr>
 <td align="left"><code>5</code> <code>Andrea</code></td>
 <td align="center"><code>0 ✅丨0 pts</code></td>
 <td align="center"><code>0 ✅丨<b>0 pts</b></code></td>
 <td align="center"><code>😴 0</code></td>
-<td align="center"><code>▁ · · · · · · · · · · · · ·</code></td>
-<td align="center"><code>33/124</code></td>
+<td align="center"><code>· · · · · · · · · · · · · ·</code></td>
+<td align="center"><code>33/125</code></td>
 </tr>
 <tr>
 <td align="left"><code>6</code> <code>cici</code></td>
@@ -70,7 +70,7 @@
 <td align="center"><code>0 ✅丨<b>0 pts</b></code></td>
 <td align="center"><code>😴 0</code></td>
 <td align="center"><code>· · · · · · · · · · · · · ·</code></td>
-<td align="center"><code>33/105</code></td>
+<td align="center"><code>33/106</code></td>
 </tr>
 <tr>
 <td align="left"><code>7</code> <code>sky</code></td>
@@ -78,7 +78,7 @@
 <td align="center"><code>0 ✅丨<b>0 pts</b></code></td>
 <td align="center"><code>😴 0</code></td>
 <td align="center"><code>· · · · · · · · · · · · · ·</code></td>
-<td align="center"><code>30/106</code></td>
+<td align="center"><code>30/107</code></td>
 </tr>
 <tr>
 <td align="left"><code>8</code> <code>Alan</code></td>
@@ -86,7 +86,7 @@
 <td align="center"><code>0 ✅丨<b>0 pts</b></code></td>
 <td align="center"><code>😴 0</code></td>
 <td align="center"><code>· · · · · · · · · · · · · ·</code></td>
-<td align="center"><code>80/117</code></td>
+<td align="center"><code>80/118</code></td>
 </tr>
 <tr>
 <td align="left"><code>9</code> <code>john</code></td>
@@ -94,7 +94,7 @@
 <td align="center"><code>0 ✅丨<b>0 pts</b></code></td>
 <td align="center"><code>😴 0</code></td>
 <td align="center"><code>· · · · · · · · · · · · · ·</code></td>
-<td align="center"><code>66/133</code></td>
+<td align="center"><code>66/134</code></td>
 </tr>
 <tr>
 <td align="left"><code>10</code> <code>cheers🍻</code></td>
@@ -102,7 +102,7 @@
 <td align="center"><code>0 ✅丨<b>0 pts</b></code></td>
 <td align="center"><code>😴 0</code></td>
 <td align="center"><code>· · · · · · · · · · · · · ·</code></td>
-<td align="center"><code>37/132</code></td>
+<td align="center"><code>37/133</code></td>
 </tr>
 <tr><td colspan="6"><sub>🔥 <b>Streak</b> 😴0&nbsp; ✨1&nbsp; 💫2&nbsp; ⭐4&nbsp; 🌟6&nbsp; 🌙7&nbsp; 🌒10&nbsp; 🌓14&nbsp; 🌔20&nbsp; 🌕30&nbsp; ☀️37&nbsp; 🌈50&nbsp; 🦄100&nbsp; 👑365<br>📒 <b>Days</b> solved out of days in the group — one miss barely moves it<br>💡 <b>Scoring</b> Easy ×1 · Med ×3 · Hard ×6 — <b>✅</b> solved, <b>pts</b> weighted points<br>📊 <b>Last 14 days</b> <code>·</code> no submission · <code>░</code> no data</sub></td></tr>
 </tbody>
@@ -110,11 +110,11 @@
 
 ## 🏷️ Tags, last 7 days
 
-> Med 8
+> Med 1
 
-> <code>🔢 Array丨3</code> <code>🧵 String丨3</code> <code>🔍 Binary Search丨2</code> <code>🗂️ Hash Table丨2</code> <code>📶 Sorting丨2</code> <code>⚪ Boyer–Moore String-Search Algorithm</code> <code>🌊 Breadth-First Search</code> <code>🤿 Depth-First Search</code> <code>⚪ Knuth–Morris–Pratt Algorithm</code> <code>🔗 Linked List</code> <code>➕ Prefix Sum</code> <code>🔁 Recursion</code> <code>🪟 Sliding Window</code> <code>🥞 Stack</code> <code>🔎 String Matching</code> <code>⚪ Ternary Search</code> <code>🌳 Tree</code> <code>⚪ Z Algorithm</code>
+> <code>🔢 Array</code> <code>🗂️ Hash Table</code> <code>📶 Sorting</code> <code>🧵 String</code>
 
-<sub>🕒 Updated 2027-01-01 00:00 (America/Los_Angeles) · 16 day(s) of history · ⏱️ 100% of hourly runs landed</sub>
+<sub>🕒 Updated 2027-01-02 00:00 (America/Los_Angeles) · 16 day(s) of history · ⏱️ 100% of hourly runs landed</sub>
 
 <!-- LEADERBOARD:END -->
 
